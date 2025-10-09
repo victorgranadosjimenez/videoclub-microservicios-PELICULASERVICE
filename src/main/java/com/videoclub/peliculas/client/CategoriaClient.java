@@ -8,7 +8,8 @@ import org.springframework.web.client.RestTemplate;
 public class CategoriaClient {
 
     private final RestTemplate restTemplate;
-    private final String baseUrl = "http://localhost:8082/categorias";
+    private final String baseUrl = "https://videoclub-microservicios-categoriaservice.onrender.com/categorias";
+
 
     public CategoriaClient(RestTemplate restTemplate) {
         this.restTemplate = restTemplate;

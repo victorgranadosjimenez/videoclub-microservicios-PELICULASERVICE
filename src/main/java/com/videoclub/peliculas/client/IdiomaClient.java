@@ -8,7 +8,8 @@ import org.springframework.web.client.RestTemplate;
 public class IdiomaClient {
 
     private final RestTemplate restTemplate;
-    private final String baseUrl = "http://localhost:8083/idiomas";
+    private final String baseUrl = "https://videoclub-microservicios-idiomaservice.onrender.com/idiomas";
+
 
     public IdiomaClient(RestTemplate restTemplate) {
         this.restTemplate = restTemplate;
